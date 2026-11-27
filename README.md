@@ -1,4 +1,4 @@
-# CCA 3 -- Computer Vision Practical Assignment
+Computer Vision Practical 
 
 A practical computer vision project using Python, OpenCV, NumPy,
 Matplotlib, Pandas, scikit-image, and Ultralytics YOLO. The project is
